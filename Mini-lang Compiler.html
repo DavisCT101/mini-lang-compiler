@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1, viewport-fit=cover"
+    />
+    <title>Mini-lang Compiler</title>
+    <meta
+      name="description"
+      content="A Mini-lang compiler written in plain JavaScript. Type a small program with int/float variables, arithmetic, read/write, if/else and while, and see every compiler phase: tokens, AST, semantic analysis, three-address code, optimization, NASM assembly and program output. Resembles a compiler explorer."
+    />
+    <meta name="author" content="Davisolver" />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <h1>
+      Mini-lang Compiler
+      <span class="mut" style="font-weight: 400"
+        >lexer → parser → semantic → TAC → optimizer → NASM</span
+      >
+    </h1>
+    <div class="wrap">
+      <div class="card">
+        <div class="row">
+          <select id="ex"></select
+          ><button class="pri" id="go">Compile &amp; run</button>
+        </div>
+        <textarea id="src" spellcheck="false"></textarea>
+        <div class="mut" style="margin: 6px 0 2px">
+          Input values for <code>read</code> (space separated):
+        </div>
+        <textarea id="inp" rows="1" spellcheck="false"></textarea>
+      </div>
+      <div class="card">
+        <div class="chips" id="chips"></div>
+        <div id="errs"></div>
+        <div class="tabs" id="tabs"></div>
+        <div id="panel"></div>
+      </div>
+    </div>
+
+    <script src="app.js"></script>
+  </body>
+</html>
